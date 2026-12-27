@@ -1,0 +1,338 @@
+{
+  "name": "Basement Sessions — color palette",
+  "version": "2.0",
+  "source": "Visual identity board v2.0 (image sent by Lukas on 2026-12-27); colors sampled from the neon symbols and normalized into tokens.",
+  "brand": {
+    "primary": {
+      "hex": "#FF221A",
+      "rgb": [
+        255,
+        34,
+        26
+      ],
+      "hsl": [
+        2,
+        100,
+        55
+      ],
+      "usage": "Main brand color (the neon red of the sign); also the color of the techno genre."
+    },
+    "offWhite": {
+      "hex": "#F4EFE6",
+      "rgb": [
+        244,
+        239,
+        230
+      ],
+      "hsl": [
+        39,
+        39,
+        93
+      ],
+      "usage": "Black-and-white logo and main text on dark backgrounds."
+    },
+    "black": {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "hsl": [
+        0,
+        0,
+        0
+      ],
+      "usage": "Black logo on light backgrounds."
+    }
+  },
+  "neutrals": {
+    "background": {
+      "hex": "#050505",
+      "rgb": [
+        5,
+        5,
+        5
+      ],
+      "hsl": [
+        0,
+        0,
+        2
+      ],
+      "usage": "Main background for the interface and icons."
+    },
+    "surface": {
+      "hex": "#0B0B0B",
+      "rgb": [
+        11,
+        11,
+        11
+      ],
+      "hsl": [
+        0,
+        0,
+        4
+      ],
+      "usage": "Surfaces and panels on top of the background."
+    },
+    "surfaceElevated": {
+      "hex": "#141414",
+      "rgb": [
+        20,
+        20,
+        20
+      ],
+      "hsl": [
+        0,
+        0,
+        8
+      ],
+      "usage": "Cards and elevated elements."
+    },
+    "border": {
+      "hex": "#262626",
+      "rgb": [
+        38,
+        38,
+        38
+      ],
+      "hsl": [
+        0,
+        0,
+        15
+      ],
+      "usage": "Subtle borders and dividers."
+    },
+    "textMuted": {
+      "hex": "#A39E96",
+      "rgb": [
+        163,
+        158,
+        150
+      ],
+      "hsl": [
+        37,
+        7,
+        61
+      ],
+      "usage": "Secondary text on dark backgrounds."
+    },
+    "warmWall": {
+      "hex": "#160505",
+      "rgb": [
+        22,
+        5,
+        5
+      ],
+      "hsl": [
+        0,
+        63,
+        5
+      ],
+      "usage": "Dark warm tone of the wall behind the sign (hero/atmospheric backgrounds)."
+    }
+  },
+  "genres": {
+    "techno": {
+      "name": "Techno",
+      "primary": {
+        "hex": "#FF221A",
+        "rgb": [
+          255,
+          34,
+          26
+        ],
+        "hsl": [
+          2,
+          100,
+          55
+        ],
+        "usage": "Neon for the Techno genre: symbol, sign and room light."
+      },
+      "core": {
+        "hex": "#FF7A70",
+        "rgb": [
+          255,
+          122,
+          112
+        ],
+        "hsl": [
+          4,
+          100,
+          72
+        ],
+        "usage": "Light core of the neon tube (center of the stroke and glow)."
+      },
+      "deep": {
+        "hex": "#2B0302",
+        "rgb": [
+          43,
+          3,
+          2
+        ],
+        "hsl": [
+          1,
+          91,
+          9
+        ],
+        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      }
+    },
+    "post-punk": {
+      "name": "Post-punk",
+      "primary": {
+        "hex": "#B7EB17",
+        "rgb": [
+          183,
+          235,
+          23
+        ],
+        "hsl": [
+          75,
+          84,
+          51
+        ],
+        "usage": "Neon for the Post-punk genre: symbol, sign and room light."
+      },
+      "core": {
+        "hex": "#DCFF70",
+        "rgb": [
+          220,
+          255,
+          112
+        ],
+        "hsl": [
+          75,
+          100,
+          72
+        ],
+        "usage": "Light core of the neon tube (center of the stroke and glow)."
+      },
+      "deep": {
+        "hex": "#162404",
+        "rgb": [
+          22,
+          36,
+          4
+        ],
+        "hsl": [
+          86,
+          80,
+          8
+        ],
+        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      }
+    },
+    "darkwave": {
+      "name": "Darkwave",
+      "primary": {
+        "hex": "#F740C9",
+        "rgb": [
+          247,
+          64,
+          201
+        ],
+        "hsl": [
+          315,
+          92,
+          61
+        ],
+        "usage": "Neon for the Darkwave genre: symbol, sign and room light."
+      },
+      "core": {
+        "hex": "#FF8FE0",
+        "rgb": [
+          255,
+          143,
+          224
+        ],
+        "hsl": [
+          317,
+          100,
+          78
+        ],
+        "usage": "Light core of the neon tube (center of the stroke and glow)."
+      },
+      "deep": {
+        "hex": "#2B0420",
+        "rgb": [
+          43,
+          4,
+          32
+        ],
+        "hsl": [
+          317,
+          83,
+          9
+        ],
+        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      }
+    },
+    "synthwave": {
+      "name": "Synthwave",
+      "primary": {
+        "hex": "#08E6F4",
+        "rgb": [
+          8,
+          230,
+          244
+        ],
+        "hsl": [
+          184,
+          94,
+          49
+        ],
+        "usage": "Neon for the Synthwave genre: symbol, sign and room light."
+      },
+      "core": {
+        "hex": "#7DF3FF",
+        "rgb": [
+          125,
+          243,
+          255
+        ],
+        "hsl": [
+          186,
+          100,
+          75
+        ],
+        "usage": "Light core of the neon tube (center of the stroke and glow)."
+      },
+      "deep": {
+        "hex": "#02222B",
+        "rgb": [
+          2,
+          34,
+          43
+        ],
+        "hsl": [
+          193,
+          91,
+          9
+        ],
+        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      }
+    }
+  },
+  "cssVariables": {
+    "--bs-background": "#050505",
+    "--bs-surface": "#0B0B0B",
+    "--bs-surface-elevated": "#141414",
+    "--bs-border": "#262626",
+    "--bs-off-white": "#F4EFE6",
+    "--bs-text-muted": "#A39E96",
+    "--bs-primary": "#FF221A",
+    "--bs-techno": "#FF221A",
+    "--bs-post-punk": "#B7EB17",
+    "--bs-darkwave": "#F740C9",
+    "--bs-synthwave": "#08E6F4",
+    "--bs-techno-core": "#FF7A70",
+    "--bs-post-punk-core": "#DCFF70",
+    "--bs-darkwave-core": "#FF8FE0",
+    "--bs-synthwave-core": "#7DF3FF",
+    "--bs-techno-deep": "#2B0302",
+    "--bs-post-punk-deep": "#162404",
+    "--bs-darkwave-deep": "#2B0420",
+    "--bs-synthwave-deep": "#02222B"
+  }
+}
