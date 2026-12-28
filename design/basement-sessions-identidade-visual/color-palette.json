@@ -1,7 +1,14 @@
 {
   "name": "Basement Sessions — color palette",
-  "version": "2.0",
-  "source": "Visual identity board v2.0 (image sent by Lukas on 2026-12-27); colors sampled from the neon symbols and normalized into tokens.",
+  "version": "2.1",
+  "source": "Visual identity board v2.0 (image sent by Lukas on 2026-12-27); brand colors sampled from the neon symbols and normalized into tokens. v2.1 (2026-12-28): Lukas decided to split brand and room — see \"decision\". Room colors are derived from the themes approved on 2026-12-27; they are starting values, adjustable after visual testing.",
+  "decision": {
+    "summary": "Brand and room are two different layers and both apply; neither overrides the other.",
+    "brand": "genres.*.primary/core/deep rule the identity: symbol, logo, icons and neon sign.",
+    "room": "genres.*.room rules the environment: wall, floor, ambient light and interface accent.",
+    "darkwave": "Lukas's decision on 2026-12-28: the darkwave room is deep purple/wine with candle amber; magenta #F740C9 appears only as brand (logo/icons/sign), never as ambient light, wall or floor.",
+    "rule": "When implementing palettes, always read both layers: primary for brand/sign, room.* for the environment. Do not use primary as a wall/floor/light color without checking room."
+  },
   "brand": {
     "primary": {
       "hex": "#FF221A",
@@ -147,7 +154,7 @@
           100,
           55
         ],
-        "usage": "Neon for the Techno genre: symbol, sign and room light."
+        "usage": "Techno brand neon: symbol, logo, icons and sign. In the room, red is the emergency/accent light (see room), over gray and black concrete."
       },
       "core": {
         "hex": "#FF7A70",
@@ -176,6 +183,32 @@
           9
         ],
         "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      },
+      "room": {
+        "wall": {
+          "hex": "#23262B",
+          "usage": "Bluish gray concrete of the wall."
+        },
+        "floor": {
+          "hex": "#101114",
+          "usage": "Near-black concrete floor."
+        },
+        "floorDetail": {
+          "hex": "#3A3F46",
+          "usage": "Joints and wear on the concrete floor."
+        },
+        "light": {
+          "hex": "#E8F1FF",
+          "usage": "Cold white of the hard light that pulses on the kick."
+        },
+        "accent": {
+          "hex": "#FF221A",
+          "usage": "Emergency red: accent light and interface."
+        },
+        "sign": {
+          "hex": "#FF221A",
+          "usage": "Neon sign."
+        }
       }
     },
     "post-punk": {
@@ -192,7 +225,7 @@
           84,
           51
         ],
-        "usage": "Neon for the Post-punk genre: symbol, sign and room light."
+        "usage": "Post-punk brand neon: symbol, logo, icons and sign. In the room, the ambient light is pale fluorescent green (see room.light), not the saturated lime."
       },
       "core": {
         "hex": "#DCFF70",
@@ -221,6 +254,32 @@
           8
         ],
         "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      },
+      "room": {
+        "wall": {
+          "hex": "#2A3328",
+          "usage": "Sickly greenish gray of the peeling wall."
+        },
+        "floor": {
+          "hex": "#161A15",
+          "usage": "Dark greenish floor."
+        },
+        "floorDetail": {
+          "hex": "#46523F",
+          "usage": "Wear and stains on the floor."
+        },
+        "light": {
+          "hex": "#DDEBC8",
+          "usage": "Pale fluorescent green of the failing lamp (occasional flicker)."
+        },
+        "accent": {
+          "hex": "#B7EB17",
+          "usage": "Brand lime: sign and small accents, without washing the room."
+        },
+        "sign": {
+          "hex": "#B7EB17",
+          "usage": "Neon sign."
+        }
       }
     },
     "darkwave": {
@@ -237,7 +296,7 @@
           92,
           61
         ],
-        "usage": "Neon for the Darkwave genre: symbol, sign and room light."
+        "usage": "Darkwave brand neon: ONLY symbol, logo, icons and sign. Not a room color: wall, floor and ambient light are purple/wine/amber (see room). Decided on 2026-12-28."
       },
       "core": {
         "hex": "#FF8FE0",
@@ -266,6 +325,36 @@
           9
         ],
         "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      },
+      "room": {
+        "wall": {
+          "hex": "#2A1230",
+          "usage": "Deep purple of the wall (velvet)."
+        },
+        "wallSecondary": {
+          "hex": "#3D0F24",
+          "usage": "Wine/bordeaux: curtains, upholstery and wall gradients."
+        },
+        "floor": {
+          "hex": "#140A18",
+          "usage": "Near-black purplish floor."
+        },
+        "floorDetail": {
+          "hex": "#4A1530",
+          "usage": "Wine rug/detail on the floor."
+        },
+        "light": {
+          "hex": "#FFB45E",
+          "usage": "Candle amber: soft ambient light that breathes slowly."
+        },
+        "accent": {
+          "hex": "#FFB45E",
+          "usage": "Amber on the interface accent too; magenta does not enter the room interface."
+        },
+        "sign": {
+          "hex": "#F740C9",
+          "usage": "Magenta only here: sign/logo as the brand signature, without washing the room in magenta light."
+        }
       }
     },
     "synthwave": {
@@ -282,7 +371,7 @@
           94,
           49
         ],
-        "usage": "Neon for the Synthwave genre: symbol, sign and room light."
+        "usage": "Synthwave brand neon: symbol, logo, icons and sign. In the room, cyan is the floor grid and the accent (see room), with magenta and orange as secondary lights."
       },
       "core": {
         "hex": "#7DF3FF",
@@ -311,6 +400,36 @@
           9
         ],
         "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+      },
+      "room": {
+        "wall": {
+          "hex": "#1B0F38",
+          "usage": "Dark electric purple of the wall."
+        },
+        "floor": {
+          "hex": "#0B1026",
+          "usage": "Midnight blue floor."
+        },
+        "floorDetail": {
+          "hex": "#08E6F4",
+          "usage": "Glowing cyan grid on the floor."
+        },
+        "light": {
+          "hex": "#E83EBA",
+          "usage": "Magenta of the light sweeping the dance floor."
+        },
+        "lightSecondary": {
+          "hex": "#FF8A3D",
+          "usage": "Sunset orange: gradient and secondary light."
+        },
+        "accent": {
+          "hex": "#08E6F4",
+          "usage": "Cyan interface accent."
+        },
+        "sign": {
+          "hex": "#08E6F4",
+          "usage": "Neon sign."
+        }
       }
     }
   },
@@ -333,6 +452,32 @@
     "--bs-techno-deep": "#2B0302",
     "--bs-post-punk-deep": "#162404",
     "--bs-darkwave-deep": "#2B0420",
-    "--bs-synthwave-deep": "#02222B"
+    "--bs-synthwave-deep": "#02222B",
+    "--bs-techno-wall": "#23262B",
+    "--bs-techno-floor": "#101114",
+    "--bs-techno-floor-detail": "#3A3F46",
+    "--bs-techno-light": "#E8F1FF",
+    "--bs-techno-accent": "#FF221A",
+    "--bs-techno-sign": "#FF221A",
+    "--bs-post-punk-wall": "#2A3328",
+    "--bs-post-punk-floor": "#161A15",
+    "--bs-post-punk-floor-detail": "#46523F",
+    "--bs-post-punk-light": "#DDEBC8",
+    "--bs-post-punk-accent": "#B7EB17",
+    "--bs-post-punk-sign": "#B7EB17",
+    "--bs-darkwave-wall": "#2A1230",
+    "--bs-darkwave-wall-secondary": "#3D0F24",
+    "--bs-darkwave-floor": "#140A18",
+    "--bs-darkwave-floor-detail": "#4A1530",
+    "--bs-darkwave-light": "#FFB45E",
+    "--bs-darkwave-accent": "#FFB45E",
+    "--bs-darkwave-sign": "#F740C9",
+    "--bs-synthwave-wall": "#1B0F38",
+    "--bs-synthwave-floor": "#0B1026",
+    "--bs-synthwave-floor-detail": "#08E6F4",
+    "--bs-synthwave-light": "#E83EBA",
+    "--bs-synthwave-light-secondary": "#FF8A3D",
+    "--bs-synthwave-accent": "#08E6F4",
+    "--bs-synthwave-sign": "#08E6F4"
   }
 }
