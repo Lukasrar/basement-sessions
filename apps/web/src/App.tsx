@@ -2,6 +2,8 @@ import { APP_NAME } from '@basement/shared';
 import { useEffect, useState } from 'react';
 import * as Tone from 'tone';
 import './App.css';
+import { rampTo, start, stop } from './audio';
+import { TransportDebug } from './components/TransportDebug';
 
 function App() {
   const [isUserInside, setIsUserInside] = useState(false);
@@ -74,6 +76,16 @@ function App() {
           value={volume}
           onChange={(e) => setVolume(Number(e.target.value))}
         />
+      )}
+      {isUserInside && <TransportDebug />}
+      {/* temporary transport controls, for debugging */}
+      {isUserInside && (
+        <>
+          <button onClick={start}>start</button>
+          <button onClick={stop}>stop</button>
+          <button onClick={() => rampTo(140, 9)}>ramp to 140</button>
+          <button onClick={() => rampTo(122, 4)}>ramp to 122</button>
+        </>
       )}
     </div>
   );
