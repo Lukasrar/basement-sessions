@@ -1,9 +1,16 @@
 {
-  "name": "Basement Sessions — color palette",
-  "version": "2.0",
-  "source": "Visual identity board v2.0 (image sent by Lukas on 2026-12-27); colors sampled from the neon symbols and normalized into tokens.",
-  "brand": {
-    "primary": {
+  "nome": "Basement Sessions — paleta de cores",
+  "versao": "2.1",
+  "fonte": "Prancha de identidade visual v2.0 (imagem enviada por Lukas em 2026-12-27); cores de marca amostradas dos símbolos neon e normalizadas para tokens. v2.1 (2026-12-28): decisão de Lukas separando marca e sala — ver \"decisao\". Cores de sala derivadas dos temas aprovados em 2026-12-27; são valores de partida para implementação, ajustáveis após teste visual.",
+  "decisao": {
+    "resumo": "Marca e sala são duas camadas diferentes e as duas valem; nenhuma sobrescreve a outra.",
+    "marca": "generos.*.primary/core/deep mandam na identidade: símbolo, logo, ícones e letreiro.",
+    "sala": "generos.*.sala manda no ambiente: parede, chão, luz ambiente e destaque da interface.",
+    "darkwave": "Decisão de Lukas em 2026-12-28: a sala darkwave é roxo profundo/vinho com âmbar de vela; o magenta #F740C9 aparece só como marca (logo/ícones/letreiro), nunca como luz ambiente, parede ou chão.",
+    "regra": "Ao implementar paletas, ler sempre as duas camadas: primary para marca/letreiro, sala.* para o ambiente. Não usar primary como cor de parede/chão/luz sem checar sala."
+  },
+  "marca": {
+    "primaria": {
       "hex": "#FF221A",
       "rgb": [
         255,
@@ -15,7 +22,7 @@
         100,
         55
       ],
-      "usage": "Main brand color (the neon red of the sign); also the color of the techno genre."
+      "uso": "Cor principal da marca (vermelho neon do letreiro); também é a cor do gênero techno."
     },
     "offWhite": {
       "hex": "#F4EFE6",
@@ -29,9 +36,9 @@
         39,
         93
       ],
-      "usage": "Black-and-white logo and main text on dark backgrounds."
+      "uso": "Logo P&B e texto principal sobre fundo escuro."
     },
-    "black": {
+    "preto": {
       "hex": "#000000",
       "rgb": [
         0,
@@ -43,10 +50,10 @@
         0,
         0
       ],
-      "usage": "Black logo on light backgrounds."
+      "uso": "Logo em preto sobre fundo claro."
     }
   },
-  "neutrals": {
+  "neutros": {
     "background": {
       "hex": "#050505",
       "rgb": [
@@ -59,7 +66,7 @@
         0,
         2
       ],
-      "usage": "Main background for the interface and icons."
+      "uso": "Fundo principal da interface e dos ícones."
     },
     "surface": {
       "hex": "#0B0B0B",
@@ -73,7 +80,7 @@
         0,
         4
       ],
-      "usage": "Surfaces and panels on top of the background."
+      "uso": "Superfícies e painéis sobre o background."
     },
     "surfaceElevated": {
       "hex": "#141414",
@@ -87,7 +94,7 @@
         0,
         8
       ],
-      "usage": "Cards and elevated elements."
+      "uso": "Cards e elementos elevados."
     },
     "border": {
       "hex": "#262626",
@@ -101,7 +108,7 @@
         0,
         15
       ],
-      "usage": "Subtle borders and dividers."
+      "uso": "Bordas e divisores sutis."
     },
     "textMuted": {
       "hex": "#A39E96",
@@ -115,9 +122,9 @@
         7,
         61
       ],
-      "usage": "Secondary text on dark backgrounds."
+      "uso": "Texto secundário sobre fundo escuro."
     },
-    "warmWall": {
+    "paredeQuente": {
       "hex": "#160505",
       "rgb": [
         22,
@@ -129,12 +136,12 @@
         63,
         5
       ],
-      "usage": "Dark warm tone of the wall behind the sign (hero/atmospheric backgrounds)."
+      "uso": "Tom quente escuro da parede do letreiro (hero/fundos com clima)."
     }
   },
-  "genres": {
+  "generos": {
     "techno": {
-      "name": "Techno",
+      "nome": "Techno",
       "primary": {
         "hex": "#FF221A",
         "rgb": [
@@ -147,7 +154,7 @@
           100,
           55
         ],
-        "usage": "Neon for the Techno genre: symbol, sign and room light."
+        "uso": "Neon de marca do Techno: símbolo, logo, ícones e letreiro. Na sala, o vermelho é luz de emergência/destaque (ver sala), sobre concreto cinza e preto."
       },
       "core": {
         "hex": "#FF7A70",
@@ -161,7 +168,7 @@
           100,
           72
         ],
-        "usage": "Light core of the neon tube (center of the stroke and glow)."
+        "uso": "Núcleo claro do tubo neon (centro do traço e brilho)."
       },
       "deep": {
         "hex": "#2B0302",
@@ -175,11 +182,37 @@
           91,
           9
         ],
-        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+        "uso": "Fundo tingido escuro do gênero (gradientes e sombras coloridas)."
+      },
+      "sala": {
+        "parede": {
+          "hex": "#23262B",
+          "uso": "Concreto cinza azulado da parede."
+        },
+        "chao": {
+          "hex": "#101114",
+          "uso": "Chão de concreto quase preto."
+        },
+        "chaoDetalhe": {
+          "hex": "#3A3F46",
+          "uso": "Juntas e desgaste do concreto do chão."
+        },
+        "luz": {
+          "hex": "#E8F1FF",
+          "uso": "Branco frio da luz dura que pulsa no kick."
+        },
+        "destaque": {
+          "hex": "#FF221A",
+          "uso": "Vermelho de emergência: luz de destaque e interface."
+        },
+        "letreiro": {
+          "hex": "#FF221A",
+          "uso": "Letreiro neon."
+        }
       }
     },
     "post-punk": {
-      "name": "Post-punk",
+      "nome": "Post-punk",
       "primary": {
         "hex": "#B7EB17",
         "rgb": [
@@ -192,7 +225,7 @@
           84,
           51
         ],
-        "usage": "Neon for the Post-punk genre: symbol, sign and room light."
+        "uso": "Neon de marca do Post-punk: símbolo, logo, ícones e letreiro. Na sala, a luz ambiente é verde fluorescente pálido (ver sala.luz), não o lima saturado."
       },
       "core": {
         "hex": "#DCFF70",
@@ -206,7 +239,7 @@
           100,
           72
         ],
-        "usage": "Light core of the neon tube (center of the stroke and glow)."
+        "uso": "Núcleo claro do tubo neon (centro do traço e brilho)."
       },
       "deep": {
         "hex": "#162404",
@@ -220,11 +253,37 @@
           80,
           8
         ],
-        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+        "uso": "Fundo tingido escuro do gênero (gradientes e sombras coloridas)."
+      },
+      "sala": {
+        "parede": {
+          "hex": "#2A3328",
+          "uso": "Cinza esverdeado doente da parede descascada."
+        },
+        "chao": {
+          "hex": "#161A15",
+          "uso": "Chão escuro esverdeado."
+        },
+        "chaoDetalhe": {
+          "hex": "#46523F",
+          "uso": "Desgaste e manchas do chão."
+        },
+        "luz": {
+          "hex": "#DDEBC8",
+          "uso": "Verde fluorescente pálido da lâmpada que falha (flicker ocasional)."
+        },
+        "destaque": {
+          "hex": "#B7EB17",
+          "uso": "Lima da marca: letreiro e pequenos destaques, sem lavar a sala."
+        },
+        "letreiro": {
+          "hex": "#B7EB17",
+          "uso": "Letreiro neon."
+        }
       }
     },
     "darkwave": {
-      "name": "Darkwave",
+      "nome": "Darkwave",
       "primary": {
         "hex": "#F740C9",
         "rgb": [
@@ -237,7 +296,7 @@
           92,
           61
         ],
-        "usage": "Neon for the Darkwave genre: symbol, sign and room light."
+        "uso": "Neon de marca do Darkwave: SÓ símbolo, logo, ícones e letreiro. Não é cor da sala: parede, chão e luz ambiente são roxo/vinho/âmbar (ver sala). Decisão de 2026-12-28."
       },
       "core": {
         "hex": "#FF8FE0",
@@ -251,7 +310,7 @@
           100,
           78
         ],
-        "usage": "Light core of the neon tube (center of the stroke and glow)."
+        "uso": "Núcleo claro do tubo neon (centro do traço e brilho)."
       },
       "deep": {
         "hex": "#2B0420",
@@ -265,11 +324,41 @@
           83,
           9
         ],
-        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+        "uso": "Fundo tingido escuro do gênero (gradientes e sombras coloridas)."
+      },
+      "sala": {
+        "parede": {
+          "hex": "#2A1230",
+          "uso": "Roxo profundo da parede (veludo)."
+        },
+        "paredeSecundaria": {
+          "hex": "#3D0F24",
+          "uso": "Vinho/bordô: cortinas, estofado e degradês da parede."
+        },
+        "chao": {
+          "hex": "#140A18",
+          "uso": "Chão quase preto arroxeado."
+        },
+        "chaoDetalhe": {
+          "hex": "#4A1530",
+          "uso": "Tapete/detalhe vinho do chão."
+        },
+        "luz": {
+          "hex": "#FFB45E",
+          "uso": "Âmbar de vela: luz ambiente suave que respira devagar."
+        },
+        "destaque": {
+          "hex": "#FFB45E",
+          "uso": "Âmbar também no destaque da interface; magenta não entra na interface da sala."
+        },
+        "letreiro": {
+          "hex": "#F740C9",
+          "uso": "Magenta só aqui: letreiro/logo como assinatura da marca, sem banho de luz magenta no ambiente."
+        }
       }
     },
     "synthwave": {
-      "name": "Synthwave",
+      "nome": "Synthwave",
       "primary": {
         "hex": "#08E6F4",
         "rgb": [
@@ -282,7 +371,7 @@
           94,
           49
         ],
-        "usage": "Neon for the Synthwave genre: symbol, sign and room light."
+        "uso": "Neon de marca do Synthwave: símbolo, logo, ícones e letreiro. Na sala, o ciano é o grid do chão e o destaque (ver sala), com magenta e laranja como luzes secundárias."
       },
       "core": {
         "hex": "#7DF3FF",
@@ -296,7 +385,7 @@
           100,
           75
         ],
-        "usage": "Light core of the neon tube (center of the stroke and glow)."
+        "uso": "Núcleo claro do tubo neon (centro do traço e brilho)."
       },
       "deep": {
         "hex": "#02222B",
@@ -310,7 +399,37 @@
           91,
           9
         ],
-        "usage": "Dark tinted background for the genre (gradients and colored shadows)."
+        "uso": "Fundo tingido escuro do gênero (gradientes e sombras coloridas)."
+      },
+      "sala": {
+        "parede": {
+          "hex": "#1B0F38",
+          "uso": "Roxo elétrico escuro da parede."
+        },
+        "chao": {
+          "hex": "#0B1026",
+          "uso": "Chão azul-noite."
+        },
+        "chaoDetalhe": {
+          "hex": "#08E6F4",
+          "uso": "Grid ciano brilhando no chão."
+        },
+        "luz": {
+          "hex": "#E83EBA",
+          "uso": "Magenta da luz que varre a pista."
+        },
+        "luzSecundaria": {
+          "hex": "#FF8A3D",
+          "uso": "Laranja de pôr do sol: degradê e luz secundária."
+        },
+        "destaque": {
+          "hex": "#08E6F4",
+          "uso": "Ciano do destaque da interface."
+        },
+        "letreiro": {
+          "hex": "#08E6F4",
+          "uso": "Letreiro neon."
+        }
       }
     }
   },
@@ -333,6 +452,32 @@
     "--bs-techno-deep": "#2B0302",
     "--bs-post-punk-deep": "#162404",
     "--bs-darkwave-deep": "#2B0420",
-    "--bs-synthwave-deep": "#02222B"
+    "--bs-synthwave-deep": "#02222B",
+    "--bs-techno-wall": "#23262B",
+    "--bs-techno-floor": "#101114",
+    "--bs-techno-floor-detail": "#3A3F46",
+    "--bs-techno-light": "#E8F1FF",
+    "--bs-techno-accent": "#FF221A",
+    "--bs-techno-sign": "#FF221A",
+    "--bs-post-punk-wall": "#2A3328",
+    "--bs-post-punk-floor": "#161A15",
+    "--bs-post-punk-floor-detail": "#46523F",
+    "--bs-post-punk-light": "#DDEBC8",
+    "--bs-post-punk-accent": "#B7EB17",
+    "--bs-post-punk-sign": "#B7EB17",
+    "--bs-darkwave-wall": "#2A1230",
+    "--bs-darkwave-wall-secondary": "#3D0F24",
+    "--bs-darkwave-floor": "#140A18",
+    "--bs-darkwave-floor-detail": "#4A1530",
+    "--bs-darkwave-light": "#FFB45E",
+    "--bs-darkwave-accent": "#FFB45E",
+    "--bs-darkwave-sign": "#F740C9",
+    "--bs-synthwave-wall": "#1B0F38",
+    "--bs-synthwave-floor": "#0B1026",
+    "--bs-synthwave-floor-detail": "#08E6F4",
+    "--bs-synthwave-light": "#E83EBA",
+    "--bs-synthwave-light-secondary": "#FF8A3D",
+    "--bs-synthwave-accent": "#08E6F4",
+    "--bs-synthwave-sign": "#08E6F4"
   }
 }
