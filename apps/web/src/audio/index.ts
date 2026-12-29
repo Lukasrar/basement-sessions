@@ -1,9 +1,10 @@
 import * as Tone from 'tone';
+import { playKick } from './instruments/kick';
+import { playClosedHat } from './instruments/hat';
+import { playBass, setBassCutoff } from './instruments/bass';
+import { playClap } from './instruments/clap';
 
 let timerId: number | null = null;
-
-// metronome voice, only until the instruments arrive (BS-05)
-const click = new Tone.Synth().toDestination();
 
 // audio clock time of the next step to be scheduled, in seconds
 let nextClickTime = 0;
@@ -28,8 +29,30 @@ type Position = { bar: number; step: number; bpm: number; time: number };
 const queue: Position[] = [];
 
 const onStep = (bar: number, step: number, time: number) => {
-  const note = step % 4 === 0 ? 'C4' : 'E4';
-  click.triggerAttackRelease(note, '32n', time);
+  // position inside a 4-bar cycle, from 0 (start) to just below 1 (end)
+  const phase = ((bar % 4) * 16 + step) / 64;
+  // 0 = closed, 1 = open: rises and falls smoothly once per cycle
+  const openness = (1 - Math.cos(2 * Math.PI * phase)) / 2;
+  // exponential between 200 Hz and 1600 Hz, which the ear hears as even steps
+  setBassCutoff(200 * 8 ** openness, time);
+
+  // kick on every beat
+  if (step % 4 === 0) {
+    playKick(time);
+  }
+  // off-beat: halfway between two kicks
+  if (step % 4 === 2) {
+    playClosedHat(time);
+  }
+
+  if (step % 8 === 4) {
+    playClap(time);
+  }
+
+  // rolling bass: every step the kick leaves free
+  if (step % 4 !== 0) {
+    playBass(time);
+  }
   queue.push({ bar, step, bpm, time });
 };
 

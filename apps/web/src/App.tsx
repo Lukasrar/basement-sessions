@@ -4,6 +4,7 @@ import * as Tone from 'tone';
 import './App.css';
 import { rampTo, start, stop } from './audio';
 import { TransportDebug } from './components/TransportDebug';
+import { InstrumentDebug } from './components/InstrumentDebug';
 
 function App() {
   const [isUserInside, setIsUserInside] = useState(false);
@@ -78,6 +79,7 @@ function App() {
         />
       )}
       {isUserInside && <TransportDebug />}
+      {isUserInside && <InstrumentDebug />}
       {/* temporary transport controls, for debugging */}
       {isUserInside && (
         <>
