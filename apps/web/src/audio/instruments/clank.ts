@@ -10,6 +10,6 @@ const clank = new Tone.MetalSynth({
   envelope: { attack: 0.001, decay: 0.15, release: 0.05 },
 }).connect(bus);
 
-export const playClank = (time?: number) => {
-  clank.triggerAttackRelease(200, 0.15, time);
+export const playClank = (time?: number, velocity = 1) => {
+  clank.triggerAttackRelease(200, 0.15, time, velocity);
 };

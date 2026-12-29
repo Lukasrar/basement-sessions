@@ -14,6 +14,6 @@ const clap = new Tone.NoiseSynth({
   },
 }).connect(filter);
 
-export const playClap = (time?: number) => {
-  clap.triggerAttackRelease(0.15, time);
+export const playClap = (time?: number, velocity = 1) => {
+  clap.triggerAttackRelease(0.15, time, velocity);
 };

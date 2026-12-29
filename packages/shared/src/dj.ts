@@ -10,6 +10,8 @@ export type DJ = {
 
 export type DJAlgorithm = {
   bpmRange: Range;
+  /** Fastest the tempo may slide towards a new track, in BPM per bar. */
+  bpmPerBar?: number;
   soundSignature: string;
   scales?: string[];
   patterns?: string[];

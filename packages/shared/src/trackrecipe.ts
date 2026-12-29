@@ -1,4 +1,20 @@
-export type Layer = 'kick' | 'bass' | 'hats' | 'melody' | 'pad';
+export type Layer =
+  | 'kick'
+  | 'bass'
+  | 'hats'
+  | 'openHat'
+  | 'ride'
+  | 'clap'
+  | 'clank'
+  | 'melody'
+  | 'pad';
+
+export type Melody = {
+  /** One note per hit of the melody pattern, in order, repeated every bar. */
+  notes: string[];
+  /** Replace the last note of each 4-bar phrase, one per phrase, in turn. */
+  endings: string[];
+};
 
 export type TrackRecipe = {
   id: string;
@@ -11,6 +27,9 @@ export type TrackRecipe = {
   energy: number;
   /** Volume per layer, from 0 to 1. A missing layer does not play. */
   layers: Partial<Record<Layer, number>>;
-  patterns: string[];
+  /** 16 steps per layer: X strong, x medium, o soft, . rest. */
+  patterns: Partial<Record<Layer, string>>;
+  /** Which notes the melody layer plays; its pattern says when. */
+  melody?: Melody;
   bars: number;
 };

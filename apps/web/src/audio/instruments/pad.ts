@@ -14,7 +14,7 @@ const pad = new Tone.PolySynth(Tone.Synth, {
 }).connect(filter);
 pad.volume.value = levels.pad;
 
-export const playPad = (time?: number) => {
-  // G minor chord, same key as the bass
-  pad.triggerAttackRelease(['G2', 'A#2', 'D3'], 2, time);
+export const playPad = (time?: number, velocity = 1) => {
+  // open fifth on G: no third, so it leaves room for the G# of the melody
+  pad.triggerAttackRelease(['G2', 'D3', 'G3'], 2, time, velocity);
 };

@@ -14,6 +14,6 @@ const kick = new Tone.MembraneSynth({
   },
 }).connect(bus);
 
-export const playKick = (time?: number) => {
-  kick.triggerAttackRelease('G1', 0.4, time);
+export const playKick = (time?: number, velocity = 1) => {
+  kick.triggerAttackRelease('G1', 0.4, time, velocity);
 };

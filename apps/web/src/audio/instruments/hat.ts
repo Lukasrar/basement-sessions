@@ -14,8 +14,8 @@ const hat = new Tone.NoiseSynth({
   },
 }).connect(filter);
 
-export const playClosedHat = (time?: number) => {
-  hat.triggerAttackRelease(0.05, time);
+export const playClosedHat = (time?: number, velocity = 1) => {
+  hat.triggerAttackRelease(0.05, time, velocity);
 };
 
 // same noise through the same filter, only left ringing longer
@@ -25,6 +25,6 @@ const openHat = new Tone.NoiseSynth({
   envelope: { attack: 0.001, decay: 0.3, sustain: 0, release: 0.05 },
 }).connect(filter);
 
-export const playOpenHat = (time?: number) => {
-  openHat.triggerAttackRelease(0.3, time);
+export const playOpenHat = (time?: number, velocity = 1) => {
+  openHat.triggerAttackRelease(0.3, time, velocity);
 };

@@ -9,8 +9,29 @@ export const vesper: DJ = {
       min: 122,
       max: 140,
     },
+    bpmPerBar: 2,
     soundSignature:
-      'Melodic groove with deep bass, long breakdowns and drops that return to the base beat',
+      'Night ceremony: they lead instead of hammering, with a hypnotic phrygian motif over deep bass that always comes back to the base beat',
+    scales: ['G phrygian'],
+    patterns: [
+      'four-on-the-floor kick',
+      'rolling bass between the kicks',
+      'off-beat hats',
+      'clap on beats 2 and 4',
+      'sparse metallic percussion at the peak',
+    ],
+    timbres: [
+      'sine sub kick',
+      'filtered sawtooth bass',
+      'dark sawtooth stab',
+      'slow sawtooth pad',
+      'noise hats, ride and clap',
+    ],
+    density: 0.6,
+    energyCurve:
+      'groove, long breakdown, climb to the peak, then back to the groove',
+    transition:
+      'changes only on the downbeat of a bar, with the tempo sliding to the new track',
   },
 };
 

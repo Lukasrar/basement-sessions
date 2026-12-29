@@ -14,8 +14,8 @@ const bass = new Tone.Synth({
   },
 }).connect(filter);
 
-export const playBass = (time?: number) => {
-  bass.triggerAttackRelease('G1', 0.1, time);
+export const playBass = (time?: number, velocity = 1) => {
+  bass.triggerAttackRelease('G1', 0.1, time, velocity);
 };
 
 // moves the filter cutoff (Hz) at the given audio clock time
