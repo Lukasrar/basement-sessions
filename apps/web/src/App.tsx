@@ -1,8 +1,13 @@
-import { APP_NAME } from '@basement/shared';
+import {
+  APP_NAME,
+  vesperBreakdown,
+  vesperGroove,
+  vesperPeak,
+} from '@basement/shared';
 import { useEffect, useState } from 'react';
 import * as Tone from 'tone';
 import './App.css';
-import { rampTo, start, stop } from './audio';
+import { queueTrack, rampTo, start, stop } from './audio';
 import { TransportDebug } from './components/TransportDebug';
 import { InstrumentDebug } from './components/InstrumentDebug';
 
@@ -87,6 +92,11 @@ function App() {
           <button onClick={stop}>stop</button>
           <button onClick={() => rampTo(140, 9)}>ramp to 140</button>
           <button onClick={() => rampTo(122, 4)}>ramp to 122</button>
+          {[vesperGroove, vesperBreakdown, vesperPeak].map((track) => (
+            <button key={track.id} onClick={() => queueTrack(track)}>
+              {track.name}
+            </button>
+          ))}
         </>
       )}
     </div>

@@ -19,6 +19,7 @@ export function TransportDebug() {
 
   return (
     <div>
+      <p>track: {position ? position.trackName : '-'}</p>
       <p>bar: {position ? position.bar + 1 : '-'}</p>
       <p>step: {position ? position.step + 1 : '-'}</p>
       <p>bpm: {position ? Math.round(position.bpm) : '-'}</p>
